@@ -1,0 +1,14 @@
+name: fashion-mnist-api
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.12
+  - pytorch::pytorch
+  - pytorch::torchvision
+  - pillow
+  - pip
+  - pip:
+      - fastapi
+      - uvicorn[standard]
+      - python-multipart
